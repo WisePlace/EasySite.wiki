@@ -1,5 +1,5 @@
 # Functions
-## EasyMySQL
+### EasyMySQL
 - EasySite mysql easymysql_check
 - EasySite mysql easymysql_connection
 - EasySite mysql easymysql_database_show
@@ -13,5 +13,5 @@
 - EasySite mysql easymysql_user_drop $easymysql_user_name $easymysql_user_host
 - EasySite mysql easymysql_user_grant $easymysql_user_name $easymysql_user_host $easymysql_database_name
 - EasySite mysql easymysql_flush
-## EasyApache
+### EasyApache
 - EasySite mysql easymysql_check

@@ -1,5 +1,4 @@
-# Commands
-### EasySite
+# EasySite
 **Usage:** EasySite [option]
 - `help`
 - `version`
@@ -8,7 +7,7 @@
 - `mysql`
 - `remove`
 - `init`
-### EasyMySQL
+# EasyMySQL
 *EasyMySQL functions require EasySite environment variables: `EasySite init`*
 
 **Usage:** EasySite mysql [option] {arguments}
@@ -30,7 +29,7 @@
 - `easymysql_user_drop $easymysql_user_name $easymysql_user_host`
 - `easymysql_user_grant $easymysql_user_name $easymysql_user_host $easymysql_database_name`
 - `easymysql_flush`
-### EasyApache
+# EasyApache
 *EasyApache functions require EasySite environment variables: `EasySite init`*
 
 **Usage:** EasySite apache [option] {arguments}

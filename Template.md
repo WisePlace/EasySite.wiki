@@ -4,8 +4,8 @@
 
 # INIT #
 EasySite init
-version=
-author=
+version=0.1
+author="exemple"
 
 dir="/var/www/exemple"
 user="exemple"

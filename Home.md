@@ -1,6 +1,16 @@
 # Commands
-> **EasySite_env variables are required**
+### EasySite
+**Usage:** EasySite [option]
+- `help`
+- `version`
+- `version-raw`
+- `apache`
+- `mysql`
+- `remove`
+- `init`
 ### EasyMySQL
+*EasyMySQL functions require EasySite environment variables: `EasySite init`*
+
 **Usage:** EasySite mysql [option] {arguments}
 - `help`
 - `version`
@@ -21,6 +31,8 @@
 - `easymysql_user_grant $easymysql_user_name $easymysql_user_host $easymysql_database_name`
 - `easymysql_flush`
 ### EasyApache
+*EasyApache functions require EasySite environment variables: `EasySite init`*
+
 **Usage:** EasySite apache [option] {arguments}
 - `help`
 - `version`
